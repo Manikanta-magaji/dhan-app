@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     """Application configuration settings."""
     
     # Database
-    database_url: str = "sqlite+aiosqlite:///./firefly.db"
+    database_url: str = "sqlite+aiosqlite:///./dhan.db"
     
     # API
     api_host: str = "0.0.0.0"
@@ -22,12 +22,13 @@ class Settings(BaseSettings):
     frontend_url: str = "http://localhost:3000"
     
     # Application
-    app_name: str = "Firefly Personal Wealth Tracker"
+    app_name: str = "Dhan Personal Wealth Tracker"
     debug: bool = True
     
     class Config:
         env_file = ".env"
         case_sensitive = False
+        extra = "ignore"
 
 
 @lru_cache()
