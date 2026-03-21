@@ -4,12 +4,12 @@ services:
   backend:
     build:
       context: ./backend
-      dockerfile: Dockerfile
-    container_name: firefly-backend
+      # dockerfile: Dockerfile
+    container_name: dhan-backend
     ports:
       - "8000:8000"
     environment:
-      - DATABASE_URL=sqlite+aiosqlite:///./data/firefly.db
+      - DATABASE_URL=sqlite+aiosqlite:///./data/dhan.db
       - API_HOST=0.0.0.0
       - API_PORT=8000
       - DEFAULT_CURRENCY=INR
@@ -22,13 +22,13 @@ services:
       - ./backend/app:/app/app
     restart: unless-stopped
     networks:
-      - firefly-network
+      - dhan-network
 
   frontend:
     build:
       context: ./frontend
-      dockerfile: Dockerfile
-    container_name: firefly-frontend
+      # dockerfile: Dockerfile
+    container_name: dhan-frontend
     ports:
       - "3000:80"
     environment:
@@ -37,11 +37,11 @@ services:
       - backend
     restart: unless-stopped
     networks:
-      - firefly-network
+      - dhan-network
 
 networks:
-  firefly-network:
+  dhan-network:
     driver: bridge
 
 volumes:
-  firefly-data:
+  dhan-data:
