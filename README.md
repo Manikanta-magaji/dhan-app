@@ -1,4 +1,4 @@
-# Firefly Personal Wealth Tracker
+# Dhan Personal Wealth Tracker
 
 A self-hosted personal wealth tracking platform built following transaction ledger principles.
 
@@ -30,7 +30,7 @@ A self-hosted personal wealth tracking platform built following transaction ledg
 ## Project Structure
 
 ```
-firefly/
+dhan-app/
 ├── backend/
 │   ├── app/
 │   │   ├── api/          # API endpoints
@@ -68,7 +68,7 @@ firefly/
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd firefly
+cd dhan-app
 ```
 
 2. Create environment file:

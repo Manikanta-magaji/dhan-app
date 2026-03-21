@@ -12,7 +12,7 @@ function App() {
     <Router>
       <div className="header">
         <div className="container">
-          <h1>🔥 Firefly Personal Wealth Tracker</h1>
+          <h1>🔥 Dhan Personal Wealth Tracker</h1>
           <nav className="nav">
             <Link to="/">Dashboard</Link>
             <Link to="/persons">Persons</Link>

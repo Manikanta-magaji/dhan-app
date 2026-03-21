@@ -1,5 +1,17 @@
 FROM python:3.11-slim
 
+# Build metadata arguments
+ARG BUILD_DATE
+ARG VCS_REF
+ARG VERSION
+
+# Add metadata labels
+LABEL org.opencontainers.image.created="${BUILD_DATE}" \
+      org.opencontainers.image.revision="${VCS_REF}" \
+      org.opencontainers.image.version="${VERSION}" \
+      org.opencontainers.image.title="Dhan Backend" \
+      org.opencontainers.image.description="Personal wealth tracker backend API"
+
 WORKDIR /app
 
 # Install dependencies
